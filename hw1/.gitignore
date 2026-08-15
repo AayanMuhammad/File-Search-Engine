@@ -1,0 +1,11 @@
+*.o
+*.a
+test_suite
+example_program_ll
+example_program_ht
+.vscode/
+.devcontainer/
+.cspell/
+.clang-format
+.clang-tidy
+vgcore.*
